@@ -1,0 +1,19 @@
+# Build outputs
+GNU ARM v12.2.1 - Debug/
+GNU ARM*/
+Debug/
+Release/
+*.o
+*.d
+*.a
+*.axf
+*.bin
+*.hex
+*.map
+*.out
+*.s37
+
+# Simplicity Studio / local temp & editor artifacts
+trashed_modified_files/
+.codex/
+.projectlinkstore

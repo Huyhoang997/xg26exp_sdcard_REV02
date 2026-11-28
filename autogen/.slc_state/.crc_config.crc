@@ -1,0 +1,19 @@
+#CRC Codes for initially generated config files -- do not modify!
+FreeRTOSConfig.h=-177674491
+dmadrv_config.h=1207334949
+sl_board_control_config.h=185964020
+sl_clock_manager_oscillator_config.h=-336207235
+sl_clock_manager_tree_config.h=-856286741
+sl_core_config.h=-119586893
+sl_debug_swo_config.h=712797333
+sl_device_init_dcdc_config.h=-1134833866
+sl_device_init_emu_config.h=622680131
+sl_iostream_eusart_vcom_config.h=261139071
+sl_main_start_task_config.h=-1054800951
+sl_memory_manager_config.h=372791543
+sl_memory_manager_region_config.h=-132681117
+sl_sleeptimer_config.h=1360009810
+sl_spidrv_eusart_spi_sdcard_config.h=1244515134
+sl_uartdrv_usart_i2s_uart_config.h=43714165
+spidrv_config.h=112055036
+uartdrv_config.h=752358584
